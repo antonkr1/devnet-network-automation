@@ -27,7 +27,7 @@ Il permet de **générer**, **déployer** et **interroger** la configuration d'�
 │   ├── tasks.py      #   actions sur les équipements (show, get, deploy)
 │   ├── api.py        #   API REST Flask
 │   └── static/       #   interface web : index.html, style.css, app.js
-└── docs/             # comptes rendus de TP (PDF)
+└── docs/             #   screen pour le readme
 ```
 
 Un équipement porte **le même nom** partout : `inventory/hosts.yaml`, `data/<nom>.json` et `config/<nom>.conf`.
