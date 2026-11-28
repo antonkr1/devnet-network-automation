@@ -1,6 +1,6 @@
 # DevNet - Automatisation d'un lab réseau Cisco
 
-Projet réalisé dans le cadre du module **DevNet** (4ICS, CPE Lyon) par **Anton Kremer**.
+Projet réalisé dans le cadre du module **DevNet** (CPE Lyon).
 
 Il permet de **générer**, **déployer** et **interroger** la configuration d'équipements Cisco (routeurs C7200, switchs C3725) avec Python, et de les exposer via une **API REST**.
 
