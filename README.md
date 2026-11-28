@@ -1,4 +1,4 @@
-# DevNet – Automatisation d'un lab réseau Cisco
+# DevNet - Automatisation d'un lab réseau Cisco
 
 Projet réalisé dans le cadre du module **DevNet** (4ICS, CPE Lyon) par **Anton Kremer**.
 
