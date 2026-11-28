@@ -1,0 +1,31 @@
+{
+  "hostname": "ESW2",
+  "role": "switch",
+  "vlans": [
+    {
+      "id": "10",
+      "name": "vlan_10"
+    },
+    {
+      "id": "20",
+      "name": "vlan_20"
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "f1/1",
+      "mode": "access",
+      "vlan": "10"
+    },
+    {
+      "name": "f1/2",
+      "mode": "access",
+      "vlan": "20"
+    },
+    {
+      "name": "f1/0",
+      "mode": "trunk",
+      "allowed_vlans": "all"
+    }
+  ]
+}

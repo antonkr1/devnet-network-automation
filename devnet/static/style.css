@@ -1,0 +1,35 @@
+:root { --bg: #ffffff; --panel: #f6f7f7; --line: #dcdfde; --text: #1f2421; --dim: #7c847f; --accent: #1d5fb4; --green: #2f8a3a; --red: #c0392b; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 13px/1.55 "JetBrains Mono", "Fira Code", "DejaVu Sans Mono", ui-monospace, monospace; display: flex; flex-direction: column; }
+.bar { background: var(--panel); display: flex; gap: 24px; align-items: center; padding: 8px 16px; border-bottom: 1px solid var(--line); }
+.bar b { color: var(--accent); font-weight: 600; }
+.bar span { color: var(--dim); }
+.bar select { margin-left: auto; background: #fff; color: var(--text); border: 1px solid var(--line); font: inherit; padding: 2px 6px; }
+.wrap { flex: 1; display: grid; grid-template-columns: 380px 1fr; min-height: 0; }
+.list { border-right: 1px solid var(--line); overflow: auto; }
+.row { display: grid; grid-template-columns: 14px 1fr 120px 52px; gap: 8px; padding: 3px 16px; cursor: pointer; white-space: nowrap; }
+.row.head { color: var(--dim); cursor: default; border-bottom: 1px solid var(--line); padding-top: 8px; position: sticky; top: 0; background: var(--bg); }
+.row:not(.head):hover { background: var(--panel); }
+.row.active { background: #eef0ef; color: var(--accent); }
+.row.active .mark::before { content: "›"; }
+.row .ip, .row .type { color: var(--dim); }
+#detail { padding: 14px 20px; overflow: auto; }
+.title { font-size: 15px; color: var(--accent); }
+.meta { color: var(--dim); margin: 2px 0 14px; }
+.meta i { font-style: normal; color: var(--text); }
+.tabs { margin-bottom: 12px; }
+.tabs button { background: none; border: 0; color: var(--dim); font: inherit; padding: 0 2px; margin-right: 14px; cursor: pointer; }
+.tabs button:hover { color: var(--text); }
+.tabs button.active { color: #fff; background: var(--accent); }
+.tabs .live::after { content: "*"; color: var(--green); }
+.tabs button.active.live::after { color: #fff; }
+pre { margin: 0; white-space: pre; color: var(--text); }
+pre .c { color: var(--green); }
+table { border-collapse: collapse; }
+th, td { text-align: left; padding: 1px 24px 1px 0; vertical-align: top; }
+th { color: var(--dim); font-weight: normal; border-bottom: 1px solid var(--line); }
+.err { color: var(--red); }
+.err::before { content: "% "; }
+.dim { color: var(--dim); }
+.foot { background: var(--panel); border-top: 1px solid var(--line); padding: 4px 16px; color: var(--dim); display: flex; justify-content: space-between; }

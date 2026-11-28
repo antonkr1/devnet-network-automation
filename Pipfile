@@ -1,0 +1,17 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+jinja2 = "*"
+pyyaml = "*"
+netmiko = "*"
+napalm = "*"
+nornir = "*"
+nornir-napalm = "*"
+nornir-netmiko = "*"
+nornir-utils = "*"
+flask = "*"
+flask-cors = "*"
+

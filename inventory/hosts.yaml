@@ -1,0 +1,111 @@
+R1-CPE-BAT-A:
+  hostname: 172.16.100.125
+  groups:
+  - ios
+  data:
+    device_name: R1-CPE-BAT-A
+    site: lyon
+    building: A
+    device_type: router
+    device_model: C7200
+    locality: lyon
+    room: '001'
+R2-CPE-BAT-A:
+  hostname: 172.16.100.126
+  groups:
+  - ios
+  data:
+    device_name: R2-CPE-BAT-A
+    site: lyon
+    building: A
+    device_type: router
+    device_model: C7200
+    locality: lyon
+ESW1-CPE-BAT-A:
+  hostname: 172.16.100.123
+  groups:
+  - ios
+  data:
+    device_name: ESW1-CPE-BAT-A
+    site: lyon
+    building: A
+    device_type: router_switch
+    device_model: C3725
+    locality: lyon
+R1-CPE-BAT-B:
+  hostname: 172.16.100.189
+  groups:
+  - ios
+  data:
+    device_name: R1-CPE-BAT-B
+    site: lyon
+    building: B
+    device_type: router
+    device_model: C7200
+    locality: lyon
+R2-CPE-BAT-B:
+  hostname: 172.16.100.190
+  groups:
+  - ios
+  data:
+    device_name: R2-CPE-BAT-B
+    site: lyon
+    building: B
+    device_type: router
+    device_model: C7200
+    locality: lyon
+ESW1-CPE-BAT-B:
+  hostname: 172.16.100.187
+  groups:
+  - ios
+  data:
+    device_name: ESW1-CPE-BAT-B
+    site: lyon
+    building: B
+    device_type: router_switch
+    device_model: C3725
+    locality: lyon
+R01:
+  hostname: 172.16.100.126
+  groups:
+  - ios
+  data:
+    device_name: R01
+    site: multisite
+    device_type: router
+R02:
+  hostname: 172.16.100.190
+  groups:
+  - ios
+  data:
+    device_name: R02
+    site: multisite
+    device_type: router
+    locality: marseille
+ESW2:
+  hostname: 172.16.100.189
+  groups:
+  - ios
+  data:
+    device_name: ESW2
+    site: multisite
+    device_type: router_switch
+    locality: marseille
+R03:
+  hostname: 172.16.100.254
+  groups:
+  - ios
+  data:
+    device_name: R03
+    site: multisite
+    device_type: router
+    locality: paris
+ESW3:
+  hostname: 172.16.100.253
+  groups:
+  - ios
+  data:
+    device_name: ESW3
+    site: multisite
+    device_type: router_switch
+    locality: paris

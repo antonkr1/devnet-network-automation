@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>devnet</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="bar">
+    <b>devnet</b><span>automatisation réseau</span>
+    <select id="site"><option value="">site: tous</option><option value="lyon">site: lyon</option><option value="multisite">site: multisite</option></select>
+  </div>
+  <div class="wrap">
+    <div class="list">
+      <div class="row head"><span></span><span>HOST</span><span>MGMT</span><span>TYPE</span></div>
+      <div id="devices"></div>
+    </div>
+    <div id="detail"><span class="dim">-- sélectionner un équipement --</span></div>
+  </div>
+  <div class="foot"><span id="count"></span><span>* = requête en direct sur l'équipement</span></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{# Routeur : interfaces physiques, sous-interfaces 802.1Q, VRRP et OSPF #}
+{% if hostname is defined %}
+hostname {{ hostname }}
+!
+{% endif %}
+{% for interface in interfaces %}
+interface {{ interface.name }}
+{% if interface.vlan_id is defined %}
+ encapsulation dot1Q {{ interface.vlan_id }}
+{% endif %}
+{% if interface.description is defined %}
+ description "{{ interface.description }}"
+{% endif %}
+{% if interface.ip is defined %}
+ ip address {{ interface.ip }} {{ interface.mask }}
+{% endif %}
+{% if interface.vrrp is defined %}
+ vrrp {{ interface.vrrp.group }} ip {{ interface.vrrp.ip }}
+ vrrp {{ interface.vrrp.group }} priority {{ interface.vrrp.priority }}
+{% if interface.vrrp.preempt %}
+ vrrp {{ interface.vrrp.group }} preempt
+{% endif %}
+{% endif %}
+{% if interface.vlan_id is not defined %}
+ no shutdown
+{% endif %}
+ exit
+{% endfor %}
+{% if ospf is defined %}
+!
+router ospf {{ ospf.process_id }}
+ router-id {{ ospf.router_id }}
+{% for network in ospf.networks %}
+ network {{ network.network }} area {{ network.area }}
+{% endfor %}
+ exit
+{% endif %}

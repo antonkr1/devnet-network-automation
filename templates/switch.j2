@@ -1,0 +1,23 @@
+{# Switch : VLAN puis ports access / trunk #}
+{% if hostname is defined %}
+hostname {{ hostname }}
+!
+{% endif %}
+{% for vlan in vlans %}
+vlan {{ vlan.id }}
+ name {{ vlan.name }}
+ exit
+{% endfor %}
+{% for interface in interfaces %}
+interface {{ interface.name }}
+{% if interface.description is defined %}
+ description "{{ interface.description }}"
+{% endif %}
+ switchport mode {{ interface.mode }}
+{% if interface.mode == "trunk" %}
+ switchport trunk allowed vlan {{ interface.allowed_vlans }}
+{% else %}
+ switchport access vlan {{ interface.vlan }}
+{% endif %}
+ exit
+{% endfor %}

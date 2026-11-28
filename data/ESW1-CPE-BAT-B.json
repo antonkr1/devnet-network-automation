@@ -1,0 +1,37 @@
+{
+  "role": "switch",
+  "vlans": [
+    {
+      "id": "10",
+      "name": "teacher"
+    },
+    {
+      "id": "20",
+      "name": "student"
+    }
+  ],
+  "interfaces": [
+    {
+      "name": "fa1/14",
+      "mode": "trunk",
+      "allowed_vlans": "all"
+    },
+    {
+      "name": "fa1/15",
+      "mode": "trunk",
+      "allowed_vlans": "all"
+    },
+    {
+      "name": "fa1/1",
+      "mode": "access",
+      "vlan": "10",
+      "description": "port vlan teacher"
+    },
+    {
+      "name": "fa1/2",
+      "mode": "access",
+      "vlan": "20",
+      "description": "port vlan student"
+    }
+  ]
+}
